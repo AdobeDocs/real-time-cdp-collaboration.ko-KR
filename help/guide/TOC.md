@@ -2,10 +2,10 @@
 user-guide-title: Real-Time CDP Collaboration
 breadcrumb-title: Real-Time CDP Collaboration
 user-guide-description: Adobe Real-Time CDP Collaboration은 광고주와 게시자 간 원활하고 안전한 데이터 공유 및 협업을 지원하여 실시간 대상자 인사이트 확보와 개인화된 마케팅 전략 수립을 지원해 줍니다.
-source-git-commit: 5ad6bc22bc2070de9adc9ce6256113aaeeac8fce
+source-git-commit: 7868742d243ee31b58eb27020881159c94e96661
 workflow-type: tm+mt
-source-wordcount: '283'
-ht-degree: 33%
+source-wordcount: '289'
+ht-degree: 32%
 ---
 
 # Real-Time CDP Collaboration {#using}
@@ -78,6 +78,7 @@ ht-degree: 33%
   * [개요](/help/guide/permissions/overview.md)
   * [사용자 액세스 관리](./permissions/manage-user-access.md)
   * [역할 관리](./permissions/manage-roles.md)
+  * {hide-from-toc}[계정 기반 역할 액세스 설정](./permissions/account-based-role-access.md)
 * 참조 {#reference}
   * [일반적인 질문 및 문제 해결 팁](./faqs/common-questions.md)
   * {hide-from-toc}[용어집](./glossary.md)
